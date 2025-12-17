@@ -13,7 +13,8 @@ if os.path.exists("jmeter.log"):
 if os.path.exists("html_report"):
         shutil.rmtree("html_report")
 
-with open("config_data.json") as f:
+#with open("config_data.json") as f:
+with open("./jmeter_runner/config_data.json") as f:
     config = json.load(f)
 
 # Clean report dir
