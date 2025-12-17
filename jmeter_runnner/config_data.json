@@ -1,0 +1,6 @@
+{
+  "users": 5,
+  "rampup": 2,
+  "loops": 10,
+  "param1": "external_value"
+}
